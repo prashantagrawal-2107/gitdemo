@@ -5,5 +5,3 @@ function feature1() {
 }
 
 console.log('features1.js executed in branch feature-in-one');
-
-module.exports = feature1;
